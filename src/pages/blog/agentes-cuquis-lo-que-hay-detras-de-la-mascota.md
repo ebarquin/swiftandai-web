@@ -3,7 +3,9 @@ layout: ../../layouts/PostLayout.astro
 title: "Agentes cuquis: lo que hay detrás de la mascota"
 date: "2026-12-11"
 description: "Puse a trabajar juntos a Dot y a Muse en mi búsqueda de empleo. Al pedirle a uno de ellos un inventario de lo que hacía, descubrí cuántos permisos se esconden detrás de una cara amable."
+image: /images/posts/agentes-cuquis.png
 tags: ["IA", "Agentes LLM", "Seguridad"]
+imageAlt: Un robot simpático cuya sombra conecta con iconos de carpeta, llave, reloj y web, que representan sus permisos ocultos
 ---
 
 # Agentes cuquis: lo que hay detrás de la mascota
