@@ -2,7 +2,7 @@
 layout: ../../layouts/PostLayout.astro
 title: "Agentes cuquis: lo que hay detrás de la mascota"
 date: "2026-12-11"
-description: "Puse a trabajar juntos a Dot y a Muse en mi búsqueda de empleo. Al pedirle a uno de ellos un inventario de lo que hacía, descubrí cuántos permisos se esconden detrás de una cara amable."
+description: "Puse a trabajar juntos a Dot y a Muse para rastrear oportunidades. Al pedirle a uno de ellos un inventario de lo que hacía, descubrí cuántos permisos se esconden detrás de una cara amable."
 image: /images/posts/agentes-cuquis.png
 tags: ["IA", "Agentes LLM", "Seguridad"]
 imageAlt: Un robot simpático cuya sombra conecta con iconos de carpeta, llave, reloj y web, que representan sus permisos ocultos
@@ -34,7 +34,7 @@ Así que le pedí a Muse un inventario: todas sus tareas programadas, todos sus 
 
 ## El inventario
 
-Muse se portó bien: no había enviado nada fuera, no había tocado ningún CV y respetó todos los límites que le había puesto. Pero el inventario dejó claro que tenía mucho más de lo que necesitaba para su trabajo.
+Muse se portó bien: no había enviado nada fuera, no había tocado ningún documento y respetó todos los límites que le había puesto. Pero el inventario dejó claro que tenía mucho más de lo que necesitaba para su trabajo.
 
 | Qué encontré | Para qué servía | Lo necesitaba |
 | --- | --- | --- |
@@ -58,7 +58,7 @@ Nada de lo que encontré era un fallo de Muse. Cada permiso se concedió en alg�
 Hay tres riesgos que se esconden detrás de esa cara amable:
 
 - **Los permisos se acumulan.** Cada conector que añades por una tarea se queda ahí cuando la tarea termina. Mi credencial de la Raspberry llevaba días obsoleta y seguía guardada.
-- **El agente lee contenido que no controlas.** Muse leía anuncios de empleo de internet mientras tenía permiso de escritura en la carpeta con mis documentos profesionales, con mi teléfono y mi correo. Basta un anuncio con instrucciones escondidas (lo que se conoce como inyección de instrucciones) para que un agente con demasiados permisos haga algo que no le pediste. En mi servidor los comentarios ya se tratan como datos y no como órdenes, pero la mejor defensa es que el agente no tenga acceso a lo que no necesita.
+- **El agente lee contenido que no controlas.** Muse leía anuncios de internet mientras tenía permiso de escritura en la carpeta con mis documentos profesionales, con mi teléfono y mi correo. Basta un anuncio con instrucciones escondidas (lo que se conoce como inyección de instrucciones) para que un agente con demasiados permisos haga algo que no le pediste. En mi servidor los comentarios ya se tratan como datos y no como órdenes, pero la mejor defensa es que el agente no tenga acceso a lo que no necesita.
 - **Las tareas son invisibles.** En un chat ves lo que pasa. Un agente siempre encendido trabaja cuando no miras: más de cien ejecuciones al día que nadie revisa, cada una con acceso a todo lo que tiene conectado.
 
 La mascota no es el problema; es una buena decisión de diseño para que la tecnología sea accesible. El problema es confundir lo amable con lo inofensivo.
