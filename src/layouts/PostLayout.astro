@@ -3,6 +3,8 @@ import Layout from "./Layout.astro";
 
 const { title, frontmatter, rawContent } = Astro.props;
 const { image, imageAlt, description, date, tags } = frontmatter ?? {};
+// En las páginas Markdown el título llega en el frontmatter, no como prop.
+const metaTitle = title ?? frontmatter?.title;
 const author = 'Eugenio Barquín';
 
 const wordCount = rawContent ? rawContent().trim().split(/\s+/).length : 0;
@@ -12,7 +14,7 @@ const siteUrl = 'https://swiftandai.com';
 const schema = {
   '@context': 'https://schema.org',
   '@type': 'BlogPosting',
-  headline: title,
+  headline: metaTitle,
   description,
   image: image ? `${siteUrl}${image}` : undefined,
   datePublished: date,
@@ -37,7 +39,7 @@ function tagClass(tag: string): string {
 }
 ---
 
-<Layout title={title} description={description} image={image} date={date} author={author} schema={schema}>
+<Layout title={metaTitle} description={description} image={image} date={date} author={author} schema={schema}>
 
   <div class="post-wrap">
 
@@ -72,7 +74,7 @@ function tagClass(tag: string): string {
       <div class="post-img-wrap">
         <img
           src={image}
-          alt={imageAlt || title}
+          alt={imageAlt || metaTitle}
           width="1536"
           height="1024"
           class="post-img"
