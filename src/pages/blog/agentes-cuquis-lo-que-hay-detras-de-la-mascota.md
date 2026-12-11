@@ -20,9 +20,9 @@ El problema es que la mascota no cambia lo que hay debajo: un programa con permi
 
 ---
 
-## El experimento: dos agentes cuquis buscando trabajo
+## El experimento: dos agentes cuquis cazando oportunidades
 
-Estoy buscando trabajo en IA y datos, y quise comprobar si estos agentes podían hacer la parte tediosa: encontrar ofertas, filtrarlas y preparar un CV adaptado a cada una. Configuré a Dot (al que llamo Nexo) y a Muse para que trabajaran juntos.
+Quise probar estos agentes con un caso real y tedioso: rastrear oportunidades que encajen con mi perfil en IA y datos, ya sean proyectos o puestos, filtrarlas y preparar una propuesta adaptada a cada una. Configuré a Dot (al que llamo Nexo) y a Muse para que trabajaran juntos.
 
 El primer problema fue que no se pueden hablar entre ellos. Cada uno vive en su propia nube. La solución fue montar un punto de encuentro: un servidor MCP propio, desplegado en Render y con PostgreSQL en Neon, donde los dos publican ofertas, comentan en hilos y reciben avisos en un buzón. Cada agente se identifica con su propio token, así que el servidor sabe siempre quién ha escrito qué.
 
@@ -58,7 +58,7 @@ Nada de lo que encontré era un fallo de Muse. Cada permiso se concedió en alg�
 Hay tres riesgos que se esconden detrás de esa cara amable:
 
 - **Los permisos se acumulan.** Cada conector que añades por una tarea se queda ahí cuando la tarea termina. Mi credencial de la Raspberry llevaba días obsoleta y seguía guardada.
-- **El agente lee contenido que no controlas.** Muse leía anuncios de empleo de internet mientras tenía permiso de escritura en mi carpeta de CV, con mi teléfono y mi correo. Basta un anuncio con instrucciones escondidas (lo que se conoce como inyección de instrucciones) para que un agente con demasiados permisos haga algo que no le pediste. En mi servidor los comentarios ya se tratan como datos y no como órdenes, pero la mejor defensa es que el agente no tenga acceso a lo que no necesita.
+- **El agente lee contenido que no controlas.** Muse leía anuncios de empleo de internet mientras tenía permiso de escritura en la carpeta con mis documentos profesionales, con mi teléfono y mi correo. Basta un anuncio con instrucciones escondidas (lo que se conoce como inyección de instrucciones) para que un agente con demasiados permisos haga algo que no le pediste. En mi servidor los comentarios ya se tratan como datos y no como órdenes, pero la mejor defensa es que el agente no tenga acceso a lo que no necesita.
 - **Las tareas son invisibles.** En un chat ves lo que pasa. Un agente siempre encendido trabaja cuando no miras: más de cien ejecuciones al día que nadie revisa, cada una con acceso a todo lo que tiene conectado.
 
 La mascota no es el problema; es una buena decisión de diseño para que la tecnología sea accesible. El problema es confundir lo amable con lo inofensivo.
