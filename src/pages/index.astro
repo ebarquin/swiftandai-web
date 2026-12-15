@@ -79,7 +79,7 @@ const schema = {
   <section class="topics" aria-labelledby="temas">
     <div class="topics-intro">
       <h2 id="temas">Temas destacados</h2>
-      <p>Lo que más escribo y lo que viene en el taller.</p>
+      <p>Lo que más escribo.</p>
     </div>
     <div class="topics-grid">
       <a class="topic orange" href="#articulos" data-filter="swift">
@@ -94,10 +94,6 @@ const schema = {
         <svg aria-hidden="true" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="4" y="6" width="16" height="13" rx="4"/><path d="M12 6V3M9 12h.01M15 12h.01"/></svg>
         <span><b>Agentes</b><small>{plural(count('agents'))}</small></span>
       </a>
-      <div class="topic yellow">
-        <svg aria-hidden="true" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.5-.5-.5-2.5z"/></svg>
-        <span><b>Taller Hermes</b><small>Próximamente</small></span>
-      </div>
     </div>
   </section>
 
@@ -159,7 +155,7 @@ const schema = {
 .topics-intro { flex: 0 1 200px; display: flex; flex-direction: column; justify-content: center; }
 .topics-intro h2 { font-size: 24px; font-weight: 800; }
 .topics-intro p { margin: 8px 0 0; font-size: 14px; line-height: 1.5; color: var(--fg-dim); }
-.topics-grid { flex: 1 1 640px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.topics-grid { flex: 1 1 640px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
 .topic { border-radius: 14px; color: var(--bg-0); display: flex; flex-direction: column; justify-content: space-between; min-height: 170px; padding: 18px; transition: transform .18s; }
 a.topic:hover { transform: translateY(-4px); }
 .topic b { display: block; font-size: 18px; font-weight: 800; line-height: 1.2; }
@@ -184,6 +180,7 @@ a.topic:hover { transform: translateY(-4px); }
 
 @media (max-width: 960px) {
   .topics-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .topics-grid .topic:last-child { grid-column: 1 / -1; }
   .posts-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 640px) {
