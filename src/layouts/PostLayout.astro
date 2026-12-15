@@ -180,6 +180,8 @@ function tagClass(tag: string): string {
 .post-body ul, .post-body ol {
   margin: 0 0 24px; padding-left: 24px;
 }
+.post-body ul { list-style: disc; }
+.post-body ol { list-style: decimal; }
 .post-body li { margin-bottom: 8px; }
 .post-body blockquote {
   margin: 32px 0; border: 1.5px solid var(--line);
@@ -222,6 +224,10 @@ function tagClass(tag: string): string {
   padding: 12px 16px; border-bottom: 1px solid var(--line); color: var(--fg-dim);
 }
 .post-body tr:last-child td { border-bottom: none; }
+@media (max-width: 640px) {
+  .post-body table { display: block; overflow-x: auto; }
+  .post-body th, .post-body td { padding: 10px 12px; }
+}
 
 /* AUTOR */
 .post-author {
